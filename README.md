@@ -41,7 +41,7 @@
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center"> 📊 GitHub Stats</h2>
 
 <div align="center">
 
@@ -60,7 +60,7 @@
 
 <div align="center">
 
-<a href="mailto:shrestha5738u@gmail.com">shrestha5738u@gmail.com</a>
+ <a href="mailto:shrestha5738u@gmail.com">shrestha5738u@gmail.com</a>
 &nbsp;•&nbsp;
 <a href="https://www.linkedin.com/in/ukti-shrestha-1194a5364">in/ukti-shrestha-1194a5364</a>
 
